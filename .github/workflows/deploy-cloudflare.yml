@@ -34,4 +34,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist/storefront/browser --project-name=storefront --branch=${{ github.ref_name }}
+          command: pages deploy dist/storefront/browser --project-name=morning-wave-fa8a --branch=${{ github.ref_name }}

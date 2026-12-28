@@ -42,7 +42,7 @@ The GitHub Actions workflow at `.github/workflows/deploy-cloudflare.yml` builds 
 
 Before the first deployment:
 
-1. Create a Cloudflare Pages project named `storefront` with `main` as its production branch.
+1. Confirm the existing Cloudflare Pages project `morning-wave-fa8a` is in the account referenced by `CLOUDFLARE_ACCOUNT_ID` and uses `main` as its production branch.
 2. Add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` as GitHub Actions repository secrets. The API token needs permission to deploy Cloudflare Pages projects.
 3. Push the workflow and storefront to the repository's `main` branch, or run **Deploy to Cloudflare Pages** manually from the Actions tab.
 
