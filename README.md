@@ -38,13 +38,13 @@ This will compile your project and store the build artifacts in the `dist/` dire
 
 ## Deploying to Cloudflare Pages
 
-The GitHub Actions workflow at `.github/workflows/deploy-cloudflare.yml` builds the Angular app and deploys `dist/storefront/browser` to Cloudflare Pages when changes are pushed to `main`. It can also be started manually from the Actions tab.
+The GitHub Actions workflow at `.github/workflows/deploy-cloudflare.yml` builds the Angular app and deploys `dist/storefront/browser` to Cloudflare Pages on pushes to any branch. The configured production branch deploys to production; other branches create preview deployments. It can also be started manually from the Actions tab.
 
 Before the first deployment:
 
 1. Confirm the existing Cloudflare Pages project `morning-wave-fa8a` is in the account referenced by `CLOUDFLARE_ACCOUNT_ID` and uses `main` as its production branch.
 2. Add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` as GitHub Actions repository secrets. The API token needs permission to deploy Cloudflare Pages projects.
-3. Push the workflow and storefront to the repository's `main` branch, or run **Deploy to Cloudflare Pages** manually from the Actions tab.
+3. Push changes to any branch, or run **Deploy to Cloudflare Pages** manually from the Actions tab.
 
 The workflow deploys the prerendered browser output; it does not deploy the generated Node.js SSR server bundle.
 
